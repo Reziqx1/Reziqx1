@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-label="Rez — Student developer learning software engineering through hands-on projects">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#f6f8fa"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="82%" cy="18%" r="55%">
+      <stop offset="0" stop-color="#0969da" stop-opacity="0.08"/>
+      <stop offset="1" stop-color="#0969da" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#57606a" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1280" height="320" rx="20" fill="url(#bg)"/>
+  <rect width="1280" height="320" rx="20" fill="url(#grid)"/>
+  <rect width="1280" height="320" rx="20" fill="url(#glow)"/>
+  <rect x="1" y="1" width="1278" height="318" rx="19" fill="none" stroke="#d0d7de" stroke-width="2"/>
+  <rect x="80" y="68" width="56" height="3" rx="1.5" fill="#0969da"/>
+  <text x="80" y="108" fill="#57606a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" letter-spacing="3.2">STUDENT DEVELOPER</text>
+  <text x="80" y="196" fill="#1f2328" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="88" font-weight="700" letter-spacing="-2">Rez</text>
+  <text x="82" y="244" fill="#57606a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20">Learning software engineering through hands-on projects.</text>
+  <g transform="translate(1070 160)" fill="none">
+    <circle r="74" stroke="#0969da" stroke-opacity="0.28" stroke-width="1.5"/>
+    <circle r="46" stroke="#57606a" stroke-opacity="0.24" stroke-width="1.5" stroke-dasharray="4 8"/>
+    <path d="M0 -74 V-50 M0 50 V74 M-74 0 H-50 M50 0 H74" stroke="#57606a" stroke-opacity="0.34" stroke-width="1.5"/>
+    <circle r="5" fill="#0969da"/>
+    <circle cx="52" cy="-52" r="4" fill="#0969da" fill-opacity="0.85"/>
+  </g>
+</svg>

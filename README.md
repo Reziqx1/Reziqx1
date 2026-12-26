@@ -1,26 +1,23 @@
 <div align="center">
-
-# Rez
-
-<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=20&pause=1200&center=true&vCenter=true&width=520&lines=Student+developer;Learning+by+building;Linux+%7C+Developer+tools" alt="Student developer. Learning by building. Linux, developer tools." />
-
-<img src="https://skillicons.dev/icons?i=linux,bash,git,github,android&theme=dark" alt="Linux, Bash, Git, GitHub, and Android" />
-
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
+    <img src="assets/banner-light.svg" alt="Rez — Student developer learning software engineering through hands-on projects" width="100%">
+  </picture>
 </div>
 
----
+## About
 
-### About
+Student developer learning software engineering through hands-on projects. Interested in Linux, Android, and practical command-line tools, with a focus on clean code, testing, and reliable workflows.
 
-- Student developer interested in Linux and practical developer tools.
-- Learning software engineering through small, hands-on projects.
-- Focusing on clean code, testing, and reliable command-line tools.
+## Current project
 
-### Current project
+**OriginOS coding agent client**  
+Building a coding agent client exclusively for OriginOS (vivo/iQOO).
 
-Building a coding agent client exclusively for OriginOS (vivo/iQOO). Aim: a serious, focused workflow with deep OS integration, deeper customisation, stronger background reliability, and native device features such as Origin Island and a Liquid Glass-style interface.
+The aim is a serious, focused workflow with deep OS integration, deeper customisation, stronger background reliability, and native device features such as Origin Island and a Liquid Glass-style interface.
 
-### Current focus
+## Current focus
 
 - Building Termux command-line utilities and optimization strategies
 - Improving software design and testing skills
@@ -28,4 +25,4 @@ Building a coding agent client exclusively for OriginOS (vivo/iQOO). Aim: a seri
 
 ---
 
-<p align="center"><sub>Learning by building.</sub></p>
+<sub>Linux · Bash · Git · GitHub · Android</sub>
