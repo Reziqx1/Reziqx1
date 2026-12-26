@@ -18,7 +18,7 @@
 
 ### Current focus
 
-- Building small Python utilities
+- Building Termux command-line utilities and optimization strategies
 - Improving software design and testing skills
 - Exploring Linux and Android development
 
