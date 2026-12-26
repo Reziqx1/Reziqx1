@@ -16,6 +16,10 @@
 - Learning software engineering through small, hands-on projects.
 - Focusing on clean code, testing, and reliable command-line tools.
 
+### Current project
+
+Building a coding agent client exclusively for OriginOS (vivo/iQOO). Aim: a serious, focused workflow with deep OS integration, deeper customisation, stronger background reliability, and native device features such as Origin Island and a Liquid Glass-style interface.
+
 ### Current focus
 
 - Building Termux command-line utilities and optimization strategies
