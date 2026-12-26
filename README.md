@@ -1,28 +1,22 @@
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
-    <img src="assets/banner-light.svg" alt="Rez — Student developer learning software engineering through hands-on projects" width="100%">
-  </picture>
-</div>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/terminal-dark.svg">
+  <img src="assets/terminal-light.svg" alt="Terminal card: Rez, student developer, building a coding agent client for OriginOS (vivo / iQOO)" width="100%">
+</picture>
 
-## About
+Student developer learning software engineering through hands-on projects.
 
-Student developer learning software engineering through hands-on projects. Interested in Linux, Android, and practical command-line tools, with a focus on clean code, testing, and reliable workflows.
+## now
 
-## Current project
-
-**OriginOS coding agent client**  
-Building a coding agent client exclusively for OriginOS (vivo/iQOO).
+Building a coding agent client exclusively for **OriginOS (vivo / iQOO)**.
 
 The aim is a serious, focused workflow with deep OS integration, deeper customisation, stronger background reliability, and native device features such as Origin Island and a Liquid Glass-style interface.
 
-## Current focus
+## focus
 
-- Building Termux command-line utilities and optimization strategies
-- Improving software design and testing skills
-- Exploring Linux and Android development
+- Termux command-line utilities and optimization strategies
+- Software design and testing
+- Linux and Android development
 
----
+## stack
 
-<sub>Linux · Bash · Git · GitHub · Android</sub>
+`Linux` · `Bash` · `Git` · `Android`
